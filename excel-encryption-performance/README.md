@@ -21,7 +21,7 @@ The Syncfusion assemblies are included in `excel-encryption-performance/Assembli
 
 ### Command line
 
-From the repository root, run:
+From the `excel-encryption-performance` folder that contains `excel-encryption-performance.slnx`, run:
 
 ```powershell
 dotnet run -c Release --project excel-encryption-performance
@@ -54,5 +54,3 @@ Excel Save Document completed in 4467
 Excel Total processing time: 7458
 Encrypted file saved to: C:\...\Output\input_encrypted.xlsx
 ```
-
-A sample file of about 120 MB is available at `excel-encryption-performance/Data/Excel_Save_Performance_Over_100MB.xlsx`.
